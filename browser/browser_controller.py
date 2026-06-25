@@ -27,7 +27,14 @@ class BrowserController:
 
     def stop(self):
         """Closes the browser safely and saves the session to disk."""
-        if self.browser:
-            self.browser.close()
-        if self.playwright:
-            self.playwright.stop()
+        try:
+            if self.browser:
+                self.browser.close()
+        except Exception:
+            pass
+            
+        try:
+            if self.playwright:
+                self.playwright.stop()
+        except Exception:
+            pass

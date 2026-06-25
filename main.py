@@ -1,3 +1,5 @@
+import sys
+sys.stdout.reconfigure(encoding='utf-8')
 from agents.youtube_agent import YouTubeAgent
 from agents.application_agent import ApplicationAgent
 import sqlite3

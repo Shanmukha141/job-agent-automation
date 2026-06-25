@@ -18,8 +18,10 @@ class YouTubeAgent:
         url_lower = url.lower()
         blocked_domains = [
             "youtube.com", "youtu.be", "t.me", "telegram.me", 
-            "instagram.com", "topmate.io", "razorpay.com", 
-            "udemy.com", "drive.google.com", "linktr.ee", "wa.me"
+            "instagram.com", "facebook.com", "fb.com", "fb.me", 
+            "twitter.com", "x.com", "discord.com", "discord.gg",
+            "topmate.io", "razorpay.com", "udemy.com", 
+            "drive.google.com", "linktr.ee", "wa.me"
         ]
         
         if any(domain in url_lower for domain in blocked_domains):
